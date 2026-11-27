@@ -1,16 +1,16 @@
 {
  "builds": [
   {
-   "id": "2026-11-27-the-brass-albatross-steampunk-airship-at-591ef3",
-   "name": "The Brass Albatross: Steampunk Airship at Dock",
+   "id": "2026-11-27-starship-aurora-class-lander-mk-ii-107bf5",
+   "name": "Starship Aurora-Class Lander Mk II",
    "author": "",
-   "created": "2026-11-27T21:45:29.087Z",
+   "created": "2026-11-27T21:45:35.094Z",
    "size": [
-    28,
-    19,
-    14
+    25,
+    12,
+    28
    ],
-   "blocks": 1753
+   "blocks": 1674
   }
  ]
 }
